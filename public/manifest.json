@@ -1,0 +1,16 @@
+{
+  "short_name": "Shree AC",
+  "name": "Shree Air Conditioner Services Pune",
+  "description": "Premium AC Repair, Installation, and Maintenance Services in Pune, Maharashtra.",
+  "start_url": "/",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0A66C2",
+  "display": "standalone",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230099FF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- Polyfill to prevent "Cannot set property fetch of #<Window> which has only a getter" -->
+    <script>
+      (function() {
+        try {
+          var currentFetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get: function() {
+              return currentFetch;
+            },
+            set: function(value) {
+              currentFetch = value;
+            },
+            configurable: true,
+            enumerable: true
+          });
+        } catch (e) {
+          console.warn('Sandbox fetch setter bypass applied:', e);
+        }
+      })();
+    </script>
+    
+    <!-- Local SEO Optimization Title & Description -->
+    <title>AC Repair Pune | AC Installation & Gas Filling Service | Shree AC</title>
+    <meta name="description" content="Premium AC Repair, Installation, Gas Filling & Deep Cleaning in Pune. Same-day doorstep HVAC service near you. 5-Star rated, 30-day warranty. Book now!" />
+    <meta name="keywords" content="AC Repair Pune, AC Installation Pune, HVAC Contractor Pune, Air Conditioner Repair Pune, Split AC Installation Pune, Window AC Repair Pune, AC Service Near Me, HVAC Repair Pune, HVAC Maintenance Pune, AC Maintenance Pune, AC Gas Filling Pune, Emergency AC Repair Pune, Same Day AC Repair Pune, Commercial HVAC Pune, Residential HVAC Pune, Duct Cleaning Pune, AC AMC Pune" />
+    <link rel="canonical" href="https://shreeairconditionerservices.com/" />
+    
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Shree Air Conditioner Services | #1 AC Repair & Installation in Pune" />
+    <meta property="og:description" content="Fast, reliable, same-day doorstep AC Repair & Installation services across all suburbs in Pune. Certified HVAC experts with 5.0-star rating." />
+    <meta property="og:url" content="https://shreeairconditionerservices.com/" />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=1200" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shree Air Conditioner Services Pune" />
+    <meta name="twitter:description" content="Certified local technicians for split & window AC repair, installation, and gas filling in Pune. Average doorstep dispatch in 45 mins." />
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80&w=1200" />
+
+    <!-- Font Preloading for Core Web Vitals (FCP/LCP) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Favicon Placeholders -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230099FF' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2'/%3E%3C/svg%3E" />
+  </head>
+  <body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
